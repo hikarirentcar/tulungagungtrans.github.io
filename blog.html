@@ -17,8 +17,26 @@ photos: https://tulungagungtrans.com/img/2-new-avanza.png
             </div>
         </div>
     </section>
-    {% for post in site.posts %}
-        <a href="{{ post.url }}">{{ post.excerpt }}</a>
-    {% endfor %}
+    <section id="advanced-features">
+        {% for post in site.posts %}
+        <div class="features-row {% cycle '', 'section-bg' %}">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <a href="{{ post.url }}">
+                            <amp-img class="{% cycle 'advanced-feature-img-left', 'advanced-feature-img-right' %}" src="{{ post.photos | default: '/img/slider-1.jpg' }}" width="640" height="347" layout="responsive" alt="{{ post.title | escape }}"></amp-img>
+                        </a>
+                        <div>
+                            <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+                            <h3>{{ post.date | date: "%d %b %Y" }}</h3>
+                            <p>{{ post.excerpt | strip_html | truncatewords: 45 }}</p>
+                            <p><a href="{{ post.url }}">Baca Selengkapnya &rarr;</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </section>
     {% include contact.html %}
 </main>

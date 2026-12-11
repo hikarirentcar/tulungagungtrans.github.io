@@ -48,6 +48,7 @@ fb_app_id: 267068847343048
 google-my-bussiness: https://maps.google.com/maps?ll=-8.080798,111.921761&z=17&t=m&hl=en&gl=ID&mapclient=embed&cid=5724813353133569647
 whatsapp-api: https://api.whatsapp.com/send?text=Hallo%20Tulungagung%20Trans%20&%20(Name)%20(Address)%20&phone=6281233355522
 favicon: /favicon.ico
+url: https://tulungagungtrans.com
 siteurl: https://tulungagungtrans.com
 permalink: pretty
 plugins:
@@ -55,15 +56,15 @@ plugins:
   - jekyll-feed
 collections:
   data-slider:
-    output: true
+    output: false
   data-paket-wisata:
     output: true
     permalink: /data-paket-wisata/:name
   data-products:
-    output: true
+    output: false
   data-faq:
-    output: true
+    output: false
   data-gallery:
-    output: true
+    output: false
   data-instagram:
-    output: true
+    output: false

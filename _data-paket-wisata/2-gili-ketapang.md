@@ -12,7 +12,7 @@ list-3: Fasilitas 1-12 no minimal
 list-4: Rp 420 rb/orang
 list-5: Fasilitas 1-13 minimal 8
 list-6: Bebas kapan saja
-photos: https://sewamobiltulungagung.com/img/gili-ketapang.jpg
+photos: https://tulungagungtrans.com/img/gili-ketapang.jpg
 title: PRIVATE TRIP 1 DAY GILI KETAPANG
 ---
 <section id="advanced-features">

@@ -5,10 +5,10 @@ amp-img-height: 600
 amp-img-layout: responsive
 amp-img-alt: Mobilio sewa mobil tulungagung
 text-title: Mobilio
-list-1: Harga &#58; Rp. 450.000
+list-1: Harga &#58; Rp. 900.000
 list-2: Durasi &#58; 10 jam
-list-3: Harga &#58; Rp. 500.000
-list-4: Durasi &#58; Pagi s/d Malam
-list-5: Sudah Termasuk Driver
+list-3: Mobil
+list-4: Sopir
+list-5: BBM
 list-6: Pemakaian Luar Kota [Call]
 ---

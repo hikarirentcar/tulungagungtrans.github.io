@@ -4,11 +4,11 @@ amp-img-width: 570
 amp-img-height: 287
 amp-img-layout: responsive
 amp-img-alt: Isuzu Elf Giga sewa mobil tulungagung
-text-title: Isuzu Elf Giga
-list-1: Harga &#58; Call
+text-title: Isuzu Elf Giga 20 Seat
+list-1: Harga &#58; Rp. 1.800.000
 list-2: Durasi &#58; 10 jam
-list-3: Harga &#58; Call
-list-4: Durasi &#58; Pagi s/d Malam
-list-5: Sudah Termasuk Driver
+list-3: Mobil
+list-4: Sopir
+list-5: BBM
 list-6: Pemakaian Luar Kota [Call]
 ---

@@ -12,7 +12,7 @@ list-3: Fasilitas &#58;
 list-4: Hotel, Transportasi
 list-5: Tiket PP, Tour Guide
 list-6: Minimal 6 orang 
-photos: https://sewamobiltulungagung.com/img/open-trip-thailand.jpg
+photos: https://tulungagungtrans.com/img/open-trip-thailand.jpg
 title: PRIVATE TRIP THAILAND
 ---
 <section id="advanced-features">

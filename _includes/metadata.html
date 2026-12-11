@@ -13,7 +13,7 @@
 <!-- You can use Open Graph tags to customize link previews.Learn more: https://developers.facebook.com/docs/sharing/webmasters -->
 <meta property="fb:app_id" content="{{ site.fb_app_id }}" />
 <meta property="og:locale" content="{{ site.locale }}" />
-<meta property="og:url" content="{{ site.siteurl }}" />
+<meta property="og:url" content="{{ site.siteurl }}{{ page.url | replace:'index.html',''}}" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="{{ site.title }}" />
 <meta property="og:title" content="{{ page.title }} | {{ site.title }} | {{ site.company }}" />
@@ -25,8 +25,7 @@
 <meta name="twitter:title" content="{{ page.title }} | {{ site.title }} | {{ site.company }}">
 <meta name="twitter:description" content="{{ site.description }}">
 <meta name="twitter:image" content="{{ page.photos }}">
-<script type='application/ld+json'>{"@context":"http:\/\/schema.org","@type":"{{ site.type }}","@id":"#{{ site.type }}","url":"https:\/\/{{ site.company }}\/","name":"{{ page.title }} - {{ site.title }} - {{ site.company }}","potentialAction":{"@type":"SearchAction","target":"https:\/\/{{ site.company }}\/?s={search_term_string}","query-input":"required name=search_term_string"},"image":"{{ page.photos }}","address":{
-"streetAddress":"{{ site.streetAddress }}","name": "{{ site.address }}","postalCode": "{{ site.postalCode }}"},"telephone":"{{ site.telephone }}","priceRange":"100.000"}</script>
+<script type='application/ld+json'>{"@context":"https://schema.org","@type":"{{ site.type }}","@id":"#{{ site.type }}","url":"{{ site.siteurl }}/","name":"{{ page.title | escape }} - {{ site.title | escape }} - {{ site.company | escape }}","potentialAction":{"@type":"SearchAction","target":"{{ site.siteurl }}/?s={search_term_string}","query-input":"required name=search_term_string"},"image":"{{ page.photos }}","address":{"@type":"PostalAddress","streetAddress":"{{ site.streetAddress | escape }}","addressLocality":"{{ site.address | escape }}","postalCode":"{{ site.postalCode | escape }}"},"telephone":"{{ site.telephone }}","priceRange":"100.000"}</script>
 <!-- / Yoast SEO plugin. -->
 <link rel="manifest" href="/manifest.json">
 <meta name="apple-mobile-web-app-capable" content="yes">

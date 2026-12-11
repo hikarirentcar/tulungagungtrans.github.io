@@ -13,7 +13,27 @@
 
 <body>
     {% include nav.html %}
-    {{ content }}
+    <main id="main" style="padding-top: 55px;">
+    {% if content contains 'id="advanced-features"' %}
+        {% include amp-content.html html=content %}
+    {% else %}
+    <section id="advanced-features">
+        <div class="features-row">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h2>{{ page.title }}</h2>
+                        {% if page.photos %}
+                        <amp-img class="advanced-feature-img-left" src="{{ page.photos }}" width="640" height="347" layout="responsive" alt="{{ page.title | escape }}"></amp-img>
+                        {% endif %}
+                        {% include amp-content.html html=content %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    {% endif %}
+    </main>
     {% include footer.html %}
     {% include float-button.html %}
 </body>

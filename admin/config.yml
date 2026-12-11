@@ -1,0 +1,294 @@
+# Adarent CMS Tulungagung Trans - Sveltia CMS Configuration
+
+backend:
+  name: github
+  repo: hikarirentcar/tulungagungtrans.github.io
+  branch: main
+  # Jika menggunakan OAuth Proxy (misal Cloudflare Worker), aktifkan base_url di bawah:
+  # base_url: https://oauth-proxy-anda.workers.dev
+
+# Branding Adarent CMS Tulungagung Trans
+app_title: "Adarent CMS Tulungagung Trans"
+logo:
+  src: "https://cloud.klikada.com/image/klikada-logo-lingkaran.png"
+  show_in_header: true
+
+site_url: "https://tulungagungtrans.com"
+display_url: "https://tulungagungtrans.com"
+
+# Direktori upload media (sesuai struktur aset website /img/)
+media_folder: "img"
+public_folder: "/img"
+
+# Dukungan bahasa antarmuka CMS
+locale: "id"
+
+collections:
+  # ==========================================================
+  # 1. PENGATURAN WEBSITE & BRANDING (_config.yml)
+  # ==========================================================
+  - name: "settings"
+    label: "Pengaturan Website & Konten Utama"
+    files:
+      - name: "site_config"
+        label: "Identitas, Logo, Teks Beranda & Kontak"
+        file: "_config.yml"
+        fields:
+          # Identitas & Logo
+          - { label: "Judul Website (Title)", name: "title", widget: "string", hint: "Contoh: Sewa Mobil Tulungagung | Tulungagung Trans" }
+          - { label: "Nama Perusahaan", name: "company", widget: "string" }
+          - { label: "Logo Utama Website", name: "logo-2", widget: "image", hint: "Logo yang tampil di header & bagian kontak (default: /img/logo-tulungagung-trans.png)" }
+          - { label: "Favicon Website", name: "favicon", widget: "image", required: false }
+          - { label: "URL Website", name: "siteurl", widget: "string", default: "https://tulungagungtrans.com" }
+          - { label: "Canonical URL", name: "url", widget: "hidden", default: "https://tulungagungtrans.com" }
+          - { label: "Deskripsi SEO (Meta Description)", name: "description", widget: "text" }
+          - { label: "Kata Kunci SEO (Keywords)", name: "keywords", widget: "text", required: false }
+          - { label: "Teks Copyright Footer", name: "copyright", widget: "string", hint: "Mendukung tag HTML sederhana seperti <strong>" }
+
+          # Section 1: Hero / Intro
+          - { label: "Hero - Judul Utama", name: "section-1", widget: "string" }
+          - { label: "Hero - Nama Brand / Subjudul", name: "section-1-a", widget: "string" }
+          - { label: "Hero - Deskripsi Singkat", name: "section-1-b", widget: "text" }
+
+          # Section 2: Tentang Kami
+          - { label: "Tentang Kami - Judul", name: "section-2", widget: "string" }
+          - { label: "Tentang Kami - Isi Paragraf", name: "section-2-a", widget: "text" }
+
+          # Section 3: Cara Pemesanan
+          - { label: "Cara Pemesanan - Judul Section", name: "section-3", widget: "string" }
+          - { label: "Langkah 1 - Judul", name: "section-3-a", widget: "string" }
+          - { label: "Langkah 1 - Deskripsi", name: "section-3-a-des", widget: "text" }
+          - { label: "Langkah 2 - Judul", name: "section-3-b", widget: "string" }
+          - { label: "Langkah 2 - Deskripsi", name: "section-3-b-des", widget: "text" }
+          - { label: "Langkah 3 - Judul", name: "section-3-c", widget: "string" }
+          - { label: "Langkah 3 - Deskripsi", name: "section-3-c-des", widget: "text" }
+          - { label: "Langkah 4 - Judul", name: "section-3-d", widget: "string" }
+          - { label: "Langkah 4 - Deskripsi", name: "section-3-d-des", widget: "text" }
+
+          # Section 4: Call To Action
+          - { label: "CTA - Judul", name: "section-4", widget: "string" }
+          - { label: "CTA - Teks Ajakan", name: "section-4-a", widget: "string" }
+          - { label: "CTA - Teks Tombol", name: "section-4-b", widget: "string" }
+
+          # Section 5 - 8: Judul Bagian
+          - { label: "Judul Section Harga Sewa", name: "section-5", widget: "string" }
+          - { label: "Judul Section FAQ", name: "section-6", widget: "string" }
+          - { label: "Judul Section Paket Wisata", name: "section-7", widget: "string" }
+          - { label: "Judul Section Gallery", name: "section-8", widget: "string" }
+
+          # Visi, Kontak & WhatsApp
+          - { label: "Footer - Visi Paragraf 1", name: "visi-1", widget: "text" }
+          - { label: "Footer - Visi Paragraf 2", name: "visi-2", widget: "text" }
+          - { label: "Nomor Telepon (Format +62...)", name: "telephone", widget: "string", hint: "Contoh: +6281233355522 (dipakai juga untuk link WA & telp)" }
+          - { label: "Nomor Telepon Tampilan", name: "telephonedetail", widget: "string", hint: "Contoh: 0812-3335-5522" }
+          - { label: "Email", name: "email", widget: "string", required: false }
+          - { label: "Alamat Jalan", name: "streetAddress", widget: "string" }
+          - { label: "Alamat Lengkap", name: "address", widget: "text" }
+          - { label: "Kode Pos", name: "postalCode", widget: "string" }
+          - { label: "Link Google Maps / Google Business", name: "google-my-bussiness", widget: "string", required: false }
+          - { label: "Link WhatsApp Tombol Hero", name: "whatsapp-api", widget: "string" }
+          - { label: "Link Floating WhatsApp Desktop", name: "whatsapp-float-desktop", widget: "string" }
+          - { label: "Link Floating WhatsApp Mobile", name: "whatsapp-float-phone", widget: "string" }
+
+          # Sosial Media & SEO Teknis
+          - { label: "URL Instagram", name: "instagram", widget: "string", required: false }
+          - { label: "URL Facebook", name: "facebook", widget: "string", required: false }
+          - { label: "Username Twitter (tanpa @)", name: "twitter", widget: "string", required: false }
+          - { label: "URL Google+", name: "google-plus", widget: "string", required: false }
+          - { label: "Facebook App ID", name: "fb_app_id", widget: "string", required: false }
+          - { label: "Creator", name: "creator", widget: "string", required: false }
+
+          # Field Teknis Jekyll (disimpan agar tidak hilang saat update _config.yml)
+          - { label: "Bahasa (lang)", name: "lang", widget: "hidden", default: "id" }
+          - { label: "Locale", name: "locale", widget: "hidden", default: "id_ID" }
+          - { label: "Schema Type", name: "type", widget: "hidden", default: "AutoRental" }
+          - { label: "Permalink", name: "permalink", widget: "hidden", default: "pretty" }
+
+  # ==========================================================
+  # 2. PRODUK / ARMADA SEWA (_data-products)
+  # ==========================================================
+  - name: "data-products"
+    label: "Armada / Harga Sewa"
+    label_singular: "Armada"
+    folder: "_data-products"
+    create: true
+    slug: "{{slug}}"
+    identifier_field: "text-title"
+    summary: "{{text-title}} ({{list-1}})"
+    fields:
+      - { label: "Nama Mobil / Armada", name: "text-title", widget: "string" }
+      - { label: "Foto Armada", name: "amp-img-scr", widget: "image" }
+      - { label: "Alt Text Gambar (SEO)", name: "amp-img-alt", widget: "string" }
+      - { label: "Lebar Gambar (px)", name: "amp-img-width", widget: "number", value_type: "int", default: 800 }
+      - { label: "Tinggi Gambar (px)", name: "amp-img-height", widget: "number", value_type: "int", default: 600 }
+      - { label: "AMP Layout", name: "amp-img-layout", widget: "hidden", default: "responsive" }
+      - { label: "Info Baris 1 (Harga Paket 1)", name: "list-1", widget: "string", default: "Harga &#58; Rp. 450.000" }
+      - { label: "Info Baris 2 (Durasi Paket 1)", name: "list-2", widget: "string", default: "Durasi &#58; 10 jam" }
+      - { label: "Info Baris 3 (Harga Paket 2)", name: "list-3", widget: "string", default: "Harga &#58; Rp. 500.000" }
+      - { label: "Info Baris 4 (Durasi Paket 2)", name: "list-4", widget: "string", default: "Durasi &#58; Pagi s/d Malam" }
+      - { label: "Info Baris 5 (Fasilitas)", name: "list-5", widget: "string", default: "Sudah Termasuk Driver" }
+      - { label: "Info Baris 6 (Catatan)", name: "list-6", widget: "string", default: "Pemakaian Luar Kota [Call]" }
+
+  # ==========================================================
+  # 3. PAKET WISATA (_data-paket-wisata)
+  # ==========================================================
+  - name: "data-paket-wisata"
+    label: "Paket Wisata"
+    label_singular: "Paket Wisata"
+    folder: "_data-paket-wisata"
+    create: true
+    slug: "{{slug}}"
+    identifier_field: "text-title"
+    summary: "{{text-title}} - {{list-2}}"
+    fields:
+      - { label: "Layout", name: "layout", widget: "hidden", default: "post" }
+      - { label: "Judul Kartu Paket Wisata", name: "text-title", widget: "string" }
+      - { label: "Judul Halaman (SEO)", name: "title", widget: "string" }
+      - { label: "Gambar Utama Paket", name: "amp-img-scr", widget: "image" }
+      - { label: "Alt Text Gambar", name: "amp-img-alt", widget: "string" }
+      - { label: "Lebar Gambar (px)", name: "amp-img-width", widget: "number", value_type: "int", default: 800 }
+      - { label: "Tinggi Gambar (px)", name: "amp-img-height", widget: "number", value_type: "int", default: 800 }
+      - { label: "AMP Layout", name: "amp-img-layout", widget: "hidden", default: "responsive" }
+      - { label: "Foto Share Sosial Media (OG Image)", name: "photos", widget: "image", required: false }
+      - { label: "Poin 1 (Lokasi Start)", name: "list-1", widget: "string", default: "HARGA START TULUNGAGUNG" }
+      - { label: "Poin 2 (Harga)", name: "list-2", widget: "string" }
+      - { label: "Poin 3", name: "list-3", widget: "string" }
+      - { label: "Poin 4", name: "list-4", widget: "string" }
+      - { label: "Poin 5", name: "list-5", widget: "string" }
+      - { label: "Poin 6", name: "list-6", widget: "string" }
+      - { label: "Detail Lengkap Paket Wisata", name: "body", widget: "markdown", hint: "Anda dapat menulis teks, daftar, atau menyisipkan gambar Markdown (otomatis dikonversi ke AMP)." }
+
+  # ==========================================================
+  # 4. GAMBAR SLIDER (_data-slider)
+  # ==========================================================
+  - name: "data-slider"
+    label: "Gambar Slider Hero"
+    label_singular: "Slider"
+    folder: "_data-slider"
+    create: true
+    slug: "{{slug}}"
+    identifier_field: "alt"
+    summary: "{{alt}} ({{amp-img}})"
+    fields:
+      - { label: "Gambar Slider", name: "amp-img", widget: "image" }
+      - { label: "Alt Text / Keterangan Slider", name: "alt", widget: "string" }
+      - { label: "Lebar Gambar (px)", name: "width", widget: "number", value_type: "int", default: 500 }
+      - { label: "Tinggi Gambar (px)", name: "height", widget: "number", value_type: "int", default: 333 }
+
+  # ==========================================================
+  # 5. GALLERY FOTO (_data-gallery)
+  # ==========================================================
+  - name: "data-gallery"
+    label: "Gallery Foto"
+    label_singular: "Foto Gallery"
+    folder: "_data-gallery"
+    create: true
+    slug: "{{slug}}"
+    identifier_field: "amp-img-alt"
+    summary: "{{amp-img-alt}}"
+    fields:
+      - { label: "Gambar Gallery", name: "amp-img-scr", widget: "image" }
+      - { label: "Keterangan / Alt Text", name: "amp-img-alt", widget: "string" }
+      - { label: "Lebar Gambar (px)", name: "amp-img-width", widget: "number", value_type: "int", default: 800 }
+      - { label: "Tinggi Gambar (px)", name: "amp-img-height", widget: "number", value_type: "int", default: 600 }
+      - { label: "AMP Layout", name: "amp-img-layout", widget: "hidden", default: "responsive" }
+
+  # ==========================================================
+  # 6. INSTAGRAM FEED (_data-instagram)
+  # ==========================================================
+  - name: "data-instagram"
+    label: "Feed Instagram (Halaman Gallery)"
+    label_singular: "Post Instagram"
+    folder: "_data-instagram"
+    create: true
+    slug: "ig-{{slug}}"
+    identifier_field: "data-shortcode"
+    summary: "Instagram: {{data-shortcode}}"
+    fields:
+      - label: "Instagram Shortcode"
+        name: "data-shortcode"
+        widget: "string"
+        hint: "Masukkan kode dari URL postingan Instagram. Misal dari https://www.instagram.com/p/B2cEujgAxCl/ ambil: B2cEujgAxCl"
+
+  # ==========================================================
+  # 7. FAQ (_data-faq)
+  # ==========================================================
+  - name: "data-faq"
+    label: "FAQ (Tanya Jawab)"
+    label_singular: "FAQ"
+    folder: "_data-faq"
+    create: true
+    slug: "{{slug}}"
+    identifier_field: "question"
+    summary: "{{question}}"
+    fields:
+      - { label: "Pertanyaan", name: "question", widget: "string" }
+      - { label: "Jawaban", name: "answer", widget: "text" }
+
+  # ==========================================================
+  # 8. ARTIKEL / POSTING BLOG (_posts)
+  # ==========================================================
+  - name: "posts"
+    label: "Artikel & Blog"
+    label_singular: "Artikel"
+    folder: "_posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}}"
+    fields:
+      - { label: "Layout", name: "layout", widget: "hidden", default: "post" }
+      - { label: "Judul Artikel", name: "title", widget: "string" }
+      - { label: "Tanggal Publikasi", name: "date", widget: "datetime", required: true }
+      - { label: "Gambar Utama / Share OG Image", name: "photos", widget: "image", required: false }
+      - { label: "Excerpt Separator", name: "excerpt_separator", widget: "hidden", default: "<!--more-->" }
+      - label: "Isi Artikel"
+        name: "body"
+        widget: "markdown"
+        hint: "Gunakan <!--more--> untuk memisahkan ringkasan (excerpt) yang tampil di halaman daftar Blog. Gambar Markdown otomatis dikonversi ke <amp-img>."
+
+  # ==========================================================
+  # 9. METADATA HALAMAN STATIS (Title & OG Image per halaman)
+  # ==========================================================
+  - name: "pages"
+    label: "Metadata Halaman"
+    files:
+      - name: "home_page"
+        label: "Halaman Utama (index.html)"
+        file: "index.html"
+        fields:
+          - { label: "Layout", name: "layout", widget: "hidden", default: "home" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Foto Share Sosial Media (OG Image)", name: "photos", widget: "image" }
+          - { label: "Konten Template (Jangan diubah jika tidak perlu)", name: "body", widget: "code", default_language: "html" }
+      - name: "harga_sewa_page"
+        label: "Halaman Harga Sewa (harga-sewa.html)"
+        file: "harga-sewa.html"
+        fields:
+          - { label: "Layout", name: "layout", widget: "hidden", default: "price" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Foto Share Sosial Media (OG Image)", name: "photos", widget: "image" }
+          - { label: "Konten Template", name: "body", widget: "code", default_language: "html" }
+      - name: "paket_wisata_page"
+        label: "Halaman Paket Wisata (paket-wisata.html)"
+        file: "paket-wisata.html"
+        fields:
+          - { label: "Layout", name: "layout", widget: "hidden", default: "paket-wisata" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Foto Share Sosial Media (OG Image)", name: "photos", widget: "image" }
+          - { label: "Konten Template", name: "body", widget: "code", default_language: "html" }
+      - name: "gallery_page"
+        label: "Halaman Gallery (gallery.html)"
+        file: "gallery.html"
+        fields:
+          - { label: "Layout", name: "layout", widget: "hidden", default: "gallery" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Foto Share Sosial Media (OG Image)", name: "photos", widget: "image" }
+          - { label: "Konten Template", name: "body", widget: "code", default_language: "html" }
+      - name: "blog_page"
+        label: "Halaman Blog (blog.html)"
+        file: "blog.html"
+        fields:
+          - { label: "Layout", name: "layout", widget: "hidden", default: "blog" }
+          - { label: "Judul Halaman", name: "title", widget: "string" }
+          - { label: "Foto Share Sosial Media (OG Image)", name: "photos", widget: "image" }
+          - { label: "Konten Template", name: "body", widget: "code", default_language: "html" }
