@@ -1,10 +1,10 @@
 ---
-layout: post
+layout: tour
 amp-img-scr: /img/gili-ketapang.jpg
 amp-img-width: 800
 amp-img-height: 800
 amp-img-layout: responsive
-amp-img-alt: PRIVATE TRIP 1 DAY GILI KETAPANG
+amp-img-alt: Private Trip 1 Day Gili Ketapang Tulungagung Trans
 text-title: PRIVATE TRIP 1 DAY GILI KETAPANG
 list-1: HARGA START TULUNGAGUNG
 list-2: Rp 350 rb/orang
@@ -12,80 +12,45 @@ list-3: Fasilitas 1-12 no minimal
 list-4: Rp 420 rb/orang
 list-5: Fasilitas 1-13 minimal 8
 list-6: Bebas kapan saja
-photos: https://tulungagungtrans.com/img/gili-ketapang.jpg
-title: PRIVATE TRIP 1 DAY GILI KETAPANG
+photos: /img/gili-ketapang.jpg
+title: Private Trip 1 Day Gili Ketapang – Snorkeling & Foto Underwater
+description: Paket Private Trip 1 Day Gili Ketapang dari Tulungagung Trans. Tidak bisa berenang tetap bisa foto underwater dengan full face snorkel, guide, dan dokumentasi lengkap.
+youtube_id: dcWcYP5L884
 ---
-<section id="advanced-features">
-<div class="features-row">
-<div class="container">
-<div class="row">
-<div class="col-12">
-<br>
-<amp-img class="advanced-feature-img-right wow fadeInRight" src="/img/gili-ketapang.jpeg" width="800" height="800" layout="responsive" alt="sewa mobil tulungagung"></amp-img>
-<div class="wow fadeInLeft">
-<br>
-<h2>PRIVATE TRIP 1 DAY GILI KETAPANG</h2>
-<h3>GAK BISA RENANG DIJAMIN BISA POTO UNDERWATER</h3>
-<br>
-<ul>
-<li>Rp 350 rb/orang - Fasilitas 1-12 no minimal</li>
-<li>Rp 420 rb/orang - Fasilitas 1-13 minimal 8 (kurang/lebih harga menyesuaikan)</li>
-</ul>
-<ol type="1">FASILITAS
-<li>Kapal dari pelabuhan ke Gili Ketapang PP</li>
-<li>Snorkeling Set (Full Face Snorkel untuk mereka yang tidak bisa berenang dan takut ke air tapi ingin menikmati snorkeling)</li>
-<li>Pelampung Viking Stylist dan Standar Internasional</li>
-<li>Fin (kaki katak) bagi yang butuh dan mampu freedive</li>
-<li>Makan Siang ikan bakar + air mineral</li>
-<li>Friendly And Profesional Guide</li>
-<li>Fotografer underwater + Actinon camp + Free Poto underwater</li>
-<li>Dokumentasi Up water</li>
-<li>Rest Area Cafe Jbing SPBU Mayangan (bisa digunakan istirahat bagi mereka yang berangkat malam)</li>
-<li>Gazebo di Ujung barat Gili Ketapang</li>
-<li>Bisa Bermalam di Basecamp Dekat Alun-alun Kota (bagi yang berangkat malam dari kota asal dan hendak bermalam di Probolinggo)</li>
-<li>Asuransi</li>
-<li>Drone Phantom 3 Pro/Phantom 4 + 2 baterai + Pilot + instruktur + Kamera DSLR + gopro hero 5 + Editing video Instagram 1-2 video + youtube + file asli</li>
-</ol>
-<br>
-<ul>
-<li>Ekslude (Biaya diluar paket)</li>
-<li>Masuk Pelabuhan 2.000, Parkir 3.000 (motor) 10.000 (mobil) dan Kamar Mandi Shower di Gili Ketapang 3.000</li>
-</ul>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section id="advanced-features">
-<div class="features-row section-bg">
-<div class="container">
-<div class="row">
-<div class="col-12">
-<amp-youtube class="advanced-feature-img-left wow fadeInRight"
-    data-videoid="dcWcYP5L884"
-    layout="responsive"
-    width="525" height="341"></amp-youtube>
-<div class="wow fadeInLeft">
-<ol type="1">Itinerary :
-<li>Kumpul di Pelabuhan Tanjung Tembaga</li>
-<li>Menuju ke Gili Ketapang by kapal</li>
-<li>Pantai Timur + Jajaran Pohon + Goa Kucing </li>
-<li>Pantai Barat + Pasir Putih + Ganti Baju + Latihan Snorkeling</li>
-<li>Snorkeling 2 spot</li>
-<li>Bilas plus makan siang</li>
-<li>Penyalinan dokumentasi Underwater</li>
-<li>Kembali menuju Pelabuhan</li>
-<li>TRIP selesai</li>
-</ol>
-<ul>
-<li>Meeting point pukul 5.00-5.30-6.30-07.30-8.30-9.30 di Pelabuhan Tanjung Tembaga Lama</li>
-<li>Penyeberangan 30 menit dari Probolinggo</li>
-<li>Pulang ke Probolinggo pukul 13.30-14.30-15.30-16.30 atau kondisional</li>
-</ul>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
+Ingin menikmati keindahan bawah laut tanpa harus bisa berenang? **Private Trip 1 Day Gili Ketapang** hadir dengan perlengkapan *full face snorkel* dan pemandu profesional yang siap membantu Anda mendapatkan foto *underwater* terbaik.
+
+## Pilihan Paket & Harga
+
+- **Rp 350.000 / orang** — Fasilitas 1–12 (tanpa minimal peserta)
+- **Rp 420.000 / orang** — Fasilitas 1–13 (minimal 8 orang, kurang/lebih harga menyesuaikan)
+
+## Fasilitas Lengkap
+
+1. Kapal penyeberangan dari Pelabuhan Tanjung Tembaga ke Gili Ketapang PP.
+2. Snorkeling Set (*Full Face Snorkel* aman bagi yang tidak bisa berenang).
+3. Pelampung Viking Stylish berstandar internasional.
+4. Fin (kaki katak) bagi yang membutuhkan untuk *freedive*.
+5. Makan siang menu ikan bakar + air mineral.
+6. *Friendly and Professional Guide*.
+7. Fotografer *underwater* + *action cam* + gratis foto *underwater*.
+8. Dokumentasi *up water*.
+9. Rest Area Cafe Jbing SPBU Mayangan (untuk istirahat jika berangkat malam).
+10. Gazebo di ujung barat Pulau Gili Ketapang.
+11. Akses bermalam di Basecamp dekat Alun-alun Probolinggo.
+12. Asuransi perjalanan wisata.
+13. Dokumentasi Drone Phantom + kamera DSLR + GoPro + editing video Instagram & YouTube + file asli *(khusus paket fasilitas 1–13)*.
+
+## Biaya di Luar Paket (Exclude)
+
+- Tiket masuk pelabuhan Rp 2.000, parkir motor Rp 3.000 / mobil Rp 10.000, dan kamar mandi bilas di Gili Ketapang Rp 3.000.
+
+## Itinerary Perjalanan
+
+1. Berkumpul di Pelabuhan Tanjung Tembaga Lama (pilihan jam: 05.00, 05.30, 06.30, 07.30, 08.30, atau 09.30 WIB).
+2. Penyeberangan ke Pulau Gili Ketapang sekitar 30 menit.
+3. Eksplorasi Pantai Timur, jajaran pohon, dan Goa Kucing.
+4. Menuju Pantai Barat pasir putih, ganti baju, dan latihan snorkeling.
+5. Snorkeling di 2 spot terbaik.
+6. Bilas dan makan siang ikan bakar.
+7. Penyalinan dokumentasi foto & video *underwater*.
+8. Kembali menuju Pelabuhan Tanjung Tembaga (pukul 13.30–16.30 WIB atau kondisional).

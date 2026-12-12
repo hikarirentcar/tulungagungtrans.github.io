@@ -36,7 +36,30 @@ google-plus:
 copyright: © Copyright <strong>Tulungagung Trans</strong>. All Rights Reserved and All the trademarks are the property of their respective owners
 whatsapp-float-desktop: https://web.whatsapp.com/send?phone=6281233355522&text=Hallo, saya mau sewa mobil
 whatsapp-float-phone: whatsapp://send?text=Hallo, saya mau sewa mobil!&phone=+6281233355522
-exclude: [README.md]
+exclude: [README.md, workbox-config.js]
+defaults:
+  - scope:
+      path: ""
+      type: "data-products"
+    values:
+      layout: "product"
+  - scope:
+      path: ""
+      type: "data-paket-wisata"
+    values:
+      layout: "tour"
+  - scope:
+      path: "admin"
+    values:
+      sitemap: false
+  - scope:
+      path: "sw.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "google80eb15f70004671a.html"
+    values:
+      sitemap: false
 email: 
 type: AutoRental
 streetAddress: Jln. Plosokandang Permai
@@ -48,11 +71,9 @@ fb_app_id: 267068847343048
 google-my-bussiness: https://maps.google.com/maps?ll=-8.080798,111.921761&z=17&t=m&hl=en&gl=ID&mapclient=embed&cid=5724813353133569647
 whatsapp-api: https://api.whatsapp.com/send?text=Hallo%20Tulungagung%20Trans%20&%20(Name)%20(Address)%20&phone=6281233355522
 favicon: /favicon.ico
-url: https://tulungagungtrans.com
 siteurl: https://tulungagungtrans.com
 permalink: pretty
 plugins:
-  - jekyll-sitemap
   - jekyll-feed
 collections:
   data-slider:
@@ -61,7 +82,8 @@ collections:
     output: true
     permalink: /data-paket-wisata/:name
   data-products:
-    output: false
+    output: true
+    permalink: /harga-sewa/:name/
   data-faq:
     output: false
   data-gallery:

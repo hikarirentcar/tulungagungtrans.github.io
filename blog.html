@@ -1,42 +1,39 @@
 ---
 layout: blog
-title: Blog | Sewa Mobil Tulungagung, Sewa Motor Tulungagung dan Paket Wisata
-photos: https://tulungagungtrans.com/img/2-new-avanza.png
+title: Blog Wisata & Tips Sewa Mobil Tulungagung
+description: Artikel panduan wisata, tips sewa mobil di Tulungagung, rute perjalanan luar kota, dan rekomendasi liburan keluarga bersama Tulungagung Trans.
+photos: /img/2-new-avanza.png
 ---
 <main id="main">
     <section id="call-to-action">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-9 text-center text-lg-left">
-                    <h3 class="cta-title">Blog</h3>
-                    <p class="cta-text">Kami menyajikan informasi terkait wisata, terbaru</p>
-                </div>
-                <div class="col-lg-3 cta-btn-container text-center">
-                    <a class="cta-btn align-middle" href="tel:{{ site.telephone }}">{{ site.section-4-b }}</a>
-                </div>
+        <div class="container cta-flex">
+            <div>
+                <h1 class="cta-title">Blog &amp; Panduan Wisata</h1>
+                <p class="cta-text">Informasi rute wisata, tips sewa mobil Tulungagung, dan rekomendasi perjalanan terbaru</p>
             </div>
+            <a class="cta-btn" href="{{ site.whatsapp-api }}">{{ site.section-4-b }}</a>
         </div>
     </section>
-    <section id="advanced-features">
-        {% for post in site.posts %}
-        <div class="features-row {% cycle '', 'section-bg' %}">
-            <div class="container">
-                <div class="row">
-                    <div class="col-12">
-                        <a href="{{ post.url }}">
-                            <amp-img class="{% cycle 'advanced-feature-img-left', 'advanced-feature-img-right' %}" src="{{ post.photos | default: '/img/slider-1.jpg' }}" width="640" height="347" layout="responsive" alt="{{ post.title | escape }}"></amp-img>
-                        </a>
-                        <div>
-                            <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
-                            <h3>{{ post.date | date: "%d %b %Y" }}</h3>
-                            <p>{{ post.excerpt | strip_html | truncatewords: 45 }}</p>
-                            <p><a href="{{ post.url }}">Baca Selengkapnya &rarr;</a></p>
+    <section id="blog-list" class="section-pad section-bg">
+        <div class="container">
+            <div class="blog-grid">
+                {% for post in site.posts %}
+                <article class="pricing-card">
+                    <a href="{{ post.url }}" class="card-media cover-media" style="aspect-ratio: 16 / 9;">
+                        <amp-img src="{{ post.photos | default: '/img/slider-1.jpg' }}" layout="fill" alt="{{ post.title | escape }}"></amp-img>
+                    </a>
+                    <div class="card-body">
+                        <span class="post-meta-badge">{{ post.date | date: "%d %B %Y" }}</span>
+                        <h2 style="font-size: 1.25rem; margin-bottom: 0.6rem;"><a href="{{ post.url }}">{{ post.title }}</a></h2>
+                        <p style="font-size: 0.95rem;">{{ post.description | default: post.excerpt | strip_html | truncatewords: 32 }}</p>
+                        <div class="card-footer">
+                            <a href="{{ post.url }}" class="get-started-btn">Baca Selengkapnya &rarr;</a>
                         </div>
                     </div>
-                </div>
+                </article>
+                {% endfor %}
             </div>
         </div>
-        {% endfor %}
     </section>
     {% include contact.html %}
 </main>

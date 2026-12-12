@@ -1,49 +1,41 @@
 ---
 layout: price
-title: Harga Sewa | Sewa Mobil Tulungagung | Sewa Motor Tulungagung | Paket Wisata
-photos: https://tulungagungtrans.com/img/7-hiace.png
+title: Harga Sewa Mobil Tulungagung – Daftar Armada Terbaru
+description: Cek daftar harga sewa mobil Tulungagung terbaru di Tulungagung Trans. Tersedia Avanza, Ertiga, Mobilio, Innova Reborn, Fortuner, Pajero, Alphard, Hiace, Elf, dan Bus.
+photos: /img/7-hiace.png
 ---
-<section id="pricing" class="section-bg">
-    <div class="container">
-        <div class="section-header">
-            <h3 class="section-title">{{ site.section-5 }}</h3>
-            <span class="section-divider"></span>
-            <!-- <p class="section-description">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque</p> -->
-        </div>
-        <div class="row">
-            {% for item in site.data-products %}
-            <div class="col-lg-4 col-md-6">
-                <div class="gallery-item wow fadeInUp">
-                    <a class="gallery-popup">
-                        <amp-img lightbox="caption" class="gallery-popup" alt="{{ item.amp-img-alt }}" src="{{ item.amp-img-scr }}" width="{{ item.amp-img-width }}" height="{{ item.amp-img-height }}" layout="{{ item.amp-img-layout }}" aria-describedby="{{ item.text-title }}"></amp-img>
-                    </a>
-                    <div hidden id="{{ item.text-title }}">
-                        {{ item.text-title }}
-                        <br></i>Harga &#58; {{ item.list-1 }}
-                        <br></i>Durasi &#58; {{ item.list-2 }}
-                        <br></i>Harga &#58; {{ item.list-3 }}
-                        <br></i>Durasi &#58; {{ item.list-4 }}
-                        <br></i>{{ item.list-5 }}
-                        <br></i>{{ item.list-6 }}
-                    </div>
-                </div>
-                <div class="box wow fadeInLeft">
-                    <h3>{{ item.text-title }}</h3>
-                    <ul>
-                        <li><i class="ion-android-checkmark-circle"></i>{{ item.list-1 }}</li>
-                        <li><i class="ion-android-checkmark-circle"></i>{{ item.list-2 }}</li>
-                        <li><i class="ion-android-checkmark-circle"></i>{{ item.list-3 }}</li>
-                        <li><i class="ion-android-checkmark-circle"></i>{{ item.list-4 }}</li>
-                        <li><i class="ion-android-checkmark-circle"></i>{{ item.list-5 }}</li>
-                        <li><i class="ion-android-checkmark-circle"></i>{{ item.list-6 }}</li>
-                    </ul>
-                    <a href="https://api.whatsapp.com/send?text=Mau%20Rental%20Mobil%20{{ item.text-title }}%20(Nama)%20(Alamat%20Lengkap)%20&phone={{ site.telephone }}" class="get-started-btn">Pesan</a>
-                </div>
+<main id="main">
+    <section id="pricing" class="section-pad section-bg">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ site.section-5 }}</h1>
+                <span class="section-divider"></span>
+                <p class="section-description">Pilih armada sesuai kebutuhan perjalanan Anda. Harga transparan dengan layanan sopir profesional.</p>
             </div>
-            {% endfor %}
+            <div class="card-grid">
+                {% for item in site.data-products %}
+                <article class="pricing-card">
+                    <div class="card-media contain-media">
+                        <amp-img lightbox="caption" alt="{{ item.amp-img-alt | escape }}" src="{{ item.amp-img-scr }}" layout="fill"></amp-img>
+                    </div>
+                    <div class="card-body">
+                        <h3><a href="{{ item.url }}">{{ item.text-title }}</a></h3>
+                        <div class="price-highlight">{{ item.list-1 | remove: 'Harga &#58; ' | remove: 'Harga : ' }}</div>
+                        <ul class="card-features">
+                            {% if item.list-2 and item.list-2 != '' %}<li>{{ item.list-2 | replace: 'Durasi &#58; ', 'Durasi ' | replace: 'Durasi : ', 'Durasi ' }}</li>{% endif %}
+                            {% if item.list-3 and item.list-3 != '' %}<li>{{ item.list-3 }}</li>{% endif %}
+                            {% if item.list-4 and item.list-4 != '' %}<li>{{ item.list-4 }}</li>{% endif %}
+                            {% if item.list-5 and item.list-5 != '' %}<li>{{ item.list-5 }}</li>{% endif %}
+                            {% if item.list-6 and item.list-6 != '' %}<li>{{ item.list-6 }}</li>{% endif %}
+                        </ul>
+                        <div class="card-footer">
+                            <a href="{{ item.url }}" class="get-started-btn">Detail &amp; Pesan</a>
+                        </div>
+                    </div>
+                </article>
+                {% endfor %}
+            </div>
         </div>
-    </div>
-    </div>
-</section>
-{% include contact.html %}
+    </section>
+    {% include contact.html %}
 </main>

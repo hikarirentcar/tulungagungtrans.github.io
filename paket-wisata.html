@@ -1,43 +1,41 @@
 ---
 layout: home
-title: Paket Wisata | Sewa Mobil Tulungagung, Sewa Motor Tulungagung dan Paket Wisata
-photos: https://tulungagungtrans.com/img/gili-ketapang.jpg
+title: Paket Wisata Tulungagung & Tour Keluarga
+description: Pilihan paket wisata dari Tulungagung ke berbagai destinasi favorit bersama Tulungagung Trans. Harga transparan, armada nyaman, dan fasilitas lengkap.
+photos: /img/gili-ketapang.jpg
 ---
 <main id="main">
-    <section id="pricing">
+    <section id="pricing" class="section-pad section-bg">
         <div class="container">
             <div class="section-header">
-                <h3 class="section-title">{{ site.section-7 }}</h3>
+                <h1 class="section-title">{{ site.section-7 }}</h1>
                 <span class="section-divider"></span>
-                <!-- <p class="section-description">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque</p> -->
+                <p class="section-description">Pilihan paket wisata dan private trip terbaik berangkat dari Tulungagung dan sekitarnya</p>
             </div>
-            <div class="row">
+            <div class="card-grid">
                 {% for item in site.data-paket-wisata %}
-                <div class="col-lg-4 col-md-6">
-                    <div class="gallery-item wow fadeInUp">
-                        <a class="gallery-popup">
-                            <amp-img lightbox="caption" class="gallery-popup" alt="{{ item.amp-img-alt }}" src="{{ item.amp-img-scr }}" width="{{ item.amp-img-width }}" height="{{ item.amp-img-height }}" layout="{{ item.amp-img-layout }}" aria-describedby="{{ item.text-title }}"></amp-img>
-                        </a>
-                        <div hidden id="{{ item.text-title }}">
-                            {{ item.text-title }}
+                <article class="pricing-card">
+                    <div class="card-media cover-media">
+                        <amp-img lightbox="caption" alt="{{ item.amp-img-alt | escape }}" src="{{ item.amp-img-scr }}" layout="fill"></amp-img>
+                    </div>
+                    <div class="card-body">
+                        <h3><a href="{{ item.url }}">{{ item.text-title }}</a></h3>
+                        {% if item.list-2 and item.list-2 != '' %}<div class="price-highlight">{{ item.list-2 }}</div>{% endif %}
+                        <ul class="card-features">
+                            {% if item.list-1 and item.list-1 != '' %}<li><strong>{{ item.list-1 }}</strong></li>{% endif %}
+                            {% if item.list-3 and item.list-3 != '' %}<li>{{ item.list-3 }}</li>{% endif %}
+                            {% if item.list-4 and item.list-4 != '' %}<li>{{ item.list-4 }}</li>{% endif %}
+                            {% if item.list-5 and item.list-5 != '' %}<li>{{ item.list-5 }}</li>{% endif %}
+                            {% if item.list-6 and item.list-6 != '' %}<li>{{ item.list-6 }}</li>{% endif %}
+                        </ul>
+                        <div class="card-footer">
+                            <a href="{{ item.url }}" class="get-started-btn">Detail Trip &amp; Booking</a>
                         </div>
                     </div>
-                    <div class="box wow fadeInLeft">
-                        <h3>{{ item.text-title }}</h3>
-                        <ul>
-                            <li><i class="ion-android-checkbox-outline"></i><b>{{ item.list-1 }}</b></li>
-                            <li><i class="ion-android-checkbox-outline"></i><b>{{ item.list-2 }}</b></li>
-                            <li><i class="ion-android-checkbox-outline"></i>{{ item.list-3 }}</li>
-                            <li><i class="ion-android-checkbox-outline"></i>{{ item.list-4 }}</li>
-                            <li><i class="ion-android-checkbox-outline"></i>{{ item.list-5 }}</li>
-                            <li><i class="ion-android-checkbox-outline"></i>{{ item.list-6 }}</li>
-                        </ul>
-                        <a href="{{ item.url }}" class="get-started-btn">Detail Trip</a>
-                    </div>
-                </div>
+                </article>
                 {% endfor %}
             </div>
         </div>
     </section>
-{% include contact.html %}
+    {% include contact.html %}
 </main>

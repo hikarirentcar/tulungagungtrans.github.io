@@ -7,26 +7,51 @@
     {% include amp-project.html %}
     {% include amp-accordion.html %} {% include amp-form.html %} {% include amp-sidebar.html %} {% include amp-boilerplate.html %} 
     <style amp-custom>
-        {% include amp-custom-post.html %}
+        {% include amp-custom-modern.html %}
     </style>
 </head>
 
 <body>
     {% include nav.html %}
-    <main id="main" style="padding-top: 55px;">
+    <main id="main">
     {% if content contains 'id="advanced-features"' %}
         {% include amp-content.html html=content %}
     {% else %}
     <section id="advanced-features">
         <div class="features-row">
             <div class="container">
-                <div class="row">
-                    <div class="col-12">
-                        <h2>{{ page.title }}</h2>
-                        {% if page.photos %}
-                        <amp-img class="advanced-feature-img-left" src="{{ page.photos }}" width="640" height="347" layout="responsive" alt="{{ page.title | escape }}"></amp-img>
+                <div class="post-article-wrap">
+                    <p style="margin-bottom: 0.85rem; font-size: 0.9rem;">
+                        <a href="/">Beranda</a> &raquo;
+                        {% if page.collection == 'data-paket-wisata' %}
+                        <a href="/paket-wisata/">Paket Wisata</a>
+                        {% else %}
+                        <a href="/blog/">Blog</a>
                         {% endif %}
+                        &raquo; <span>{{ page.title }}</span>
+                    </p>
+                    {% if page.collection == 'posts' and page.date %}
+                    <span class="post-meta-badge">Dipublikasikan {{ page.date | date: "%d %B %Y" }}</span>
+                    {% endif %}
+                    <h1>{{ page.title }}</h1>
+                    {% assign post_img = page.amp-img-scr | default: page.photos %}
+                    {% if post_img %}
+                    <div class="post-hero-media">
+                        <amp-img src="{{ post_img }}" layout="fill" alt="{{ page.title | escape }}"></amp-img>
+                    </div>
+                    {% endif %}
+                    <article class="post-prose">
                         {% include amp-content.html html=content %}
+                    </article>
+                    {% if page.youtube_id and page.youtube_id != '' %}
+                    <div style="margin: 2rem 0; border-radius: var(--radius); overflow: hidden;">
+                        <amp-youtube data-videoid="{{ page.youtube_id }}" layout="responsive" width="525" height="341"></amp-youtube>
+                    </div>
+                    {% endif %}
+                    <div class="post-cta-box">
+                        <h2 style="font-size: 1.25rem; margin-top: 0;">Butuh Sewa Mobil di Tulungagung?</h2>
+                        <p style="margin-bottom: 1rem;">Cek daftar <a href="/harga-sewa/">harga sewa armada</a> atau konsultasikan jadwal perjalanan Anda langsung dengan {{ site.company }}.</p>
+                        <a href="{{ site.whatsapp-api }}" class="get-started-btn" style="width: auto; padding-inline: 1.75rem;">Hubungi WhatsApp {{ site.telephonedetail }}</a>
                     </div>
                 </div>
             </div>

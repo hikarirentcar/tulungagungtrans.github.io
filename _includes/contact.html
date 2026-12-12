@@ -1,35 +1,27 @@
 <section id="contact">
     <div class="container">
-        <div class="row wow fadeInUp">
-            <div class="col-lg-4 col-md-4">
-                <div class="contact-about">
-                    <amp-img src="{{ site.logo-2 }}" width="234" height="72" layout="fixed" alt="sewa Mobil di tulungagung"></amp-img>
-                    <p>{{ site.visi-1 }}
-                        <br>{{ site.visi-2 }}</p>
-                    <div class="social-links">
-                        <a href="{{ site.facebook }}" class="facebook"><i class="fa fa-facebook"></i></a>
-                        <a href="{{ site.instagram }}" class="instagram"><i class="fa fa-instagram"></i></a>
-                    </div>
+        <div class="contact-grid">
+            <div class="contact-about">
+                <amp-img src="{{ site.logo-2 }}" width="145" height="45" layout="fixed" alt="{{ site.company }}"></amp-img>
+                <p style="margin-top: 1rem;">{{ site.visi-1 }}<br>{{ site.visi-2 }}</p>
+                <div class="social-links">
+                    {% if site.facebook and site.facebook != '' %}<a href="{{ site.facebook }}" target="_blank" rel="noopener">Facebook</a>{% endif %}
+                    {% if site.instagram and site.instagram != '' %}<a href="{{ site.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}
                 </div>
             </div>
-            <div class="col-lg-3 col-md-4">
-                <div class="info">
-                    <div><a href="{{ site.google-my-bussiness }}">
-                                <i><amp-img src="/img/map.png" width="38" height="38" layout="fixed" alt="sewa mobil di tulungagung"></amp-img></i>
-                                <p>{{ site.streetAddress }}
-                                    <br>{{ site.address }} {{ site.postalCode }}</p></a>
-                    </div>
-                    <div><a href="sms:+{{ site.telephone }}?body=Mau%20Rental%20(Nama)%20(Alamat)">
-                                <i><amp-img src="/img/sms.png" width="38" height="38" layout="fixed" alt="sewa mobil di tulungagung"></amp-img></i>
-                                <p>{{ site.telephonedetail }}</p></a>
-                    </div>
-                    <div><a href="tel:+{{ site.telephone }}">
-                                <i><amp-img src="/img/call.png" width="38" height="38" layout="fixed" alt="sewa mobil di tulungagung"></amp-img></i>
-                                <p>{{ site.telephonedetail }}</p></a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-5 col-md-8">
+            <div class="contact-info-list">
+                <a class="contact-item" href="{{ site.google-my-bussiness }}" target="_blank" rel="noopener">
+                    <amp-img src="/img/map.png" width="32" height="32" layout="fixed" alt="Alamat {{ site.company }}"></amp-img>
+                    <p><strong>Alamat Kantor</strong><br>{{ site.streetAddress }}, {{ site.address }} {{ site.postalCode }}</p>
+                </a>
+                <a class="contact-item" href="sms:+{{ site.telephone }}?body=Mau%20Rental%20(Nama)%20(Alamat)">
+                    <amp-img src="/img/sms.png" width="32" height="32" layout="fixed" alt="SMS {{ site.company }}"></amp-img>
+                    <p><strong>SMS</strong><br>{{ site.telephonedetail }}</p>
+                </a>
+                <a class="contact-item" href="tel:+{{ site.telephone }}">
+                    <amp-img src="/img/call.png" width="32" height="32" layout="fixed" alt="Telepon {{ site.company }}"></amp-img>
+                    <p><strong>Telepon / WhatsApp</strong><br>{{ site.telephonedetail }}</p>
+                </a>
             </div>
         </div>
     </div>

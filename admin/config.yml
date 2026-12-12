@@ -116,18 +116,22 @@ collections:
     identifier_field: "text-title"
     summary: "{{text-title}} ({{list-1}})"
     fields:
+      - { label: "Layout", name: "layout", widget: "hidden", default: "product" }
       - { label: "Nama Mobil / Armada", name: "text-title", widget: "string" }
+      - { label: "Judul Halaman Detail (SEO)", name: "title", widget: "string", required: false, hint: "Contoh: Sewa Mobil Avanza Tulungagung Murah + Sopir" }
+      - { label: "Deskripsi SEO (Meta Description)", name: "description", widget: "text", required: false, hint: "Ringkasan 140-160 karakter untuk hasil pencarian Google." }
       - { label: "Foto Armada", name: "amp-img-scr", widget: "image" }
       - { label: "Alt Text Gambar (SEO)", name: "amp-img-alt", widget: "string" }
       - { label: "Lebar Gambar (px)", name: "amp-img-width", widget: "number", value_type: "int", default: 800 }
       - { label: "Tinggi Gambar (px)", name: "amp-img-height", widget: "number", value_type: "int", default: 600 }
       - { label: "AMP Layout", name: "amp-img-layout", widget: "hidden", default: "responsive" }
-      - { label: "Info Baris 1 (Harga Paket 1)", name: "list-1", widget: "string", default: "Harga &#58; Rp. 450.000" }
-      - { label: "Info Baris 2 (Durasi Paket 1)", name: "list-2", widget: "string", default: "Durasi &#58; 10 jam" }
-      - { label: "Info Baris 3 (Harga Paket 2)", name: "list-3", widget: "string", default: "Harga &#58; Rp. 500.000" }
-      - { label: "Info Baris 4 (Durasi Paket 2)", name: "list-4", widget: "string", default: "Durasi &#58; Pagi s/d Malam" }
-      - { label: "Info Baris 5 (Fasilitas)", name: "list-5", widget: "string", default: "Sudah Termasuk Driver" }
-      - { label: "Info Baris 6 (Catatan)", name: "list-6", widget: "string", default: "Pemakaian Luar Kota [Call]" }
+      - { label: "Harga Sewa (tampil besar)", name: "list-1", widget: "string", default: "Rp. 900.000" }
+      - { label: "Info Baris 1 (Durasi)", name: "list-2", widget: "string", default: "Durasi 10 jam" }
+      - { label: "Info Baris 2", name: "list-3", widget: "string", default: "Mobil" }
+      - { label: "Info Baris 3", name: "list-4", widget: "string", default: "Sopir" }
+      - { label: "Info Baris 4", name: "list-5", widget: "string", default: "BBM" }
+      - { label: "Info Baris 5 (Catatan)", name: "list-6", widget: "string", default: "Pemakaian Luar Kota [Call]" }
+      - { label: "Artikel Detail Armada (Markdown)", name: "body", widget: "markdown", required: false, hint: "Artikel unik tentang keunggulan armada ini untuk SEO Google." }
 
   # ==========================================================
   # 3. PAKET WISATA (_data-paket-wisata)
@@ -141,22 +145,24 @@ collections:
     identifier_field: "text-title"
     summary: "{{text-title}} - {{list-2}}"
     fields:
-      - { label: "Layout", name: "layout", widget: "hidden", default: "post" }
+      - { label: "Layout", name: "layout", widget: "hidden", default: "tour" }
       - { label: "Judul Kartu Paket Wisata", name: "text-title", widget: "string" }
       - { label: "Judul Halaman (SEO)", name: "title", widget: "string" }
+      - { label: "Deskripsi SEO (Meta Description)", name: "description", widget: "text", required: false, hint: "Ringkasan 140-160 karakter untuk hasil pencarian Google." }
       - { label: "Gambar Utama Paket", name: "amp-img-scr", widget: "image" }
       - { label: "Alt Text Gambar", name: "amp-img-alt", widget: "string" }
       - { label: "Lebar Gambar (px)", name: "amp-img-width", widget: "number", value_type: "int", default: 800 }
       - { label: "Tinggi Gambar (px)", name: "amp-img-height", widget: "number", value_type: "int", default: 800 }
       - { label: "AMP Layout", name: "amp-img-layout", widget: "hidden", default: "responsive" }
       - { label: "Foto Share Sosial Media (OG Image)", name: "photos", widget: "image", required: false }
-      - { label: "Poin 1 (Lokasi Start)", name: "list-1", widget: "string", default: "HARGA START TULUNGAGUNG" }
-      - { label: "Poin 2 (Harga)", name: "list-2", widget: "string" }
-      - { label: "Poin 3", name: "list-3", widget: "string" }
-      - { label: "Poin 4", name: "list-4", widget: "string" }
-      - { label: "Poin 5", name: "list-5", widget: "string" }
-      - { label: "Poin 6", name: "list-6", widget: "string" }
-      - { label: "Detail Lengkap Paket Wisata", name: "body", widget: "markdown", hint: "Anda dapat menulis teks, daftar, atau menyisipkan gambar Markdown (otomatis dikonversi ke AMP)." }
+      - { label: "ID Video YouTube (Opsional)", name: "youtube_id", widget: "string", required: false, hint: "Misal: dcWcYP5L884 dari URL youtube.com/watch?v=dcWcYP5L884" }
+      - { label: "Badge / Lokasi Start", name: "list-1", widget: "string", default: "HARGA START TULUNGAGUNG", required: false }
+      - { label: "Harga Paket (tampil besar)", name: "list-2", widget: "string", required: false, hint: "Contoh: Rp 350 rb/orang" }
+      - { label: "Highlight 1", name: "list-3", widget: "string", required: false }
+      - { label: "Highlight 2", name: "list-4", widget: "string", required: false }
+      - { label: "Highlight 3", name: "list-5", widget: "string", required: false }
+      - { label: "Highlight 4", name: "list-6", widget: "string", required: false }
+      - { label: "Artikel & Itinerary Lengkap (Markdown)", name: "body", widget: "markdown", hint: "Tulis deskripsi paket, fasilitas, itinerary, maupun sisipkan gambar Markdown (otomatis valid AMP)." }
 
   # ==========================================================
   # 4. GAMBAR SLIDER (_data-slider)
@@ -238,6 +244,7 @@ collections:
     fields:
       - { label: "Layout", name: "layout", widget: "hidden", default: "post" }
       - { label: "Judul Artikel", name: "title", widget: "string" }
+      - { label: "Deskripsi SEO (Meta Description)", name: "description", widget: "text", required: false, hint: "Ringkasan 140-160 karakter untuk hasil pencarian Google." }
       - { label: "Tanggal Publikasi", name: "date", widget: "datetime", required: true }
       - { label: "Gambar Utama / Share OG Image", name: "photos", widget: "image", required: false }
       - { label: "Excerpt Separator", name: "excerpt_separator", widget: "hidden", default: "<!--more-->" }

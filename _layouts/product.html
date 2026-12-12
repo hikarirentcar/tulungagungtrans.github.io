@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html ⚡ lang="{{ site.lang }}">
+
+<head prefix="og: http://ogp.me/ns#">
+    {% include metadata.html %}
+    {% include amp-project.html %}
+    {% include amp-accordion.html %} {% include amp-form.html %} {% include amp-sidebar.html %} {% include amp-boilerplate.html %}
+    <script async custom-element="amp-lightbox-gallery" src="https://cdn.ampproject.org/v0/amp-lightbox-gallery-0.1.js"></script>
+    <style amp-custom>
+        {% include amp-custom-modern.html %}
+    </style>
+</head>
+
+<body>
+    {% include nav.html %}
+    <main id="main">
+        <section id="advanced-features">
+            <div class="features-row">
+                <div class="container">
+                    <p style="margin-bottom: 1rem; font-size: 0.9rem;">
+                        <a href="/">Beranda</a> &raquo;
+                        <a href="/harga-sewa/">Harga Sewa</a> &raquo;
+                        <span>{{ page.text-title }}</span>
+                    </p>
+                    <div class="product-detail-hero">
+                        <div class="card-media contain-media">
+                            <amp-img lightbox alt="{{ page.amp-img-alt | default: page.text-title | escape }}" src="{{ page.amp-img-scr }}" layout="fill"></amp-img>
+                        </div>
+                        <div>
+                            <h1>Sewa {{ page.text-title }} Tulungagung</h1>
+                            <div class="price-highlight" style="text-align: left;">{{ page.list-1 | remove: 'Harga &#58; ' | remove: 'Harga : ' }}</div>
+                            <ul class="card-features">
+                                {% if page.list-2 and page.list-2 != '' %}<li>{{ page.list-2 | replace: 'Durasi &#58; ', 'Durasi ' | replace: 'Durasi : ', 'Durasi ' }}</li>{% endif %}
+                                {% if page.list-3 and page.list-3 != '' %}<li>{{ page.list-3 }}</li>{% endif %}
+                                {% if page.list-4 and page.list-4 != '' %}<li>{{ page.list-4 }}</li>{% endif %}
+                                {% if page.list-5 and page.list-5 != '' %}<li>{{ page.list-5 }}</li>{% endif %}
+                                {% if page.list-6 and page.list-6 != '' %}<li>{{ page.list-6 }}</li>{% endif %}
+                            </ul>
+                            <div class="product-detail-actions">
+                                <a href="https://api.whatsapp.com/send?text=Mau%20Rental%20Mobil%20{{ page.text-title | url_encode }}%20(Nama)%20(Alamat%20Lengkap)&phone={{ site.telephone | remove: '+' }}" class="get-started-btn" style="width: auto; padding-inline: 1.75rem;">Pesan {{ page.text-title }} via WhatsApp</a>
+                                <a href="/harga-sewa/" class="btn-secondary" style="display: inline-flex; align-items: center; padding: 0.7rem 1.35rem; border-radius: 999px; border: 1.5px solid var(--brand); color: var(--brand); font-weight: 700; font-size: 0.9rem;">Lihat Armada Lain</a>
+                            </div>
+                        </div>
+                    </div>
+                    <article>
+                        {% include amp-content.html html=content %}
+                    </article>
+                </div>
+            </div>
+        </section>
+        {% include contact.html %}
+    </main>
+    {% include footer.html %}
+    {% include float-button.html %}
+</body>
+
+</html>

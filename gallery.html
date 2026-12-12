@@ -1,30 +1,38 @@
 ---
 layout: gallery
-title: Gallery | Sewa Mobil Tulungagung, Sewa Motor Tulungagung dan Paket Wisata
-photos: https://tulungagungtrans.com/img/3-new-xenia.png
+title: Gallery Armada & Dokumentasi Perjalanan
+description: Galeri foto armada dan dokumentasi perjalanan pelanggan bersama Tulungagung Trans di berbagai destinasi wisata dan layanan carter.
+photos: /img/3-new-xenia.png
 ---
 <main id="main">
-    <section id="gallery">
-        <div class="container-fluid">
+    <section id="gallery" class="section-pad">
+        <div class="container">
             <div class="section-header">
-                <br>
-                <h3 class="section-title">{{ site.section-8 }}</h3>
+                <h1 class="section-title">{{ site.section-8 }}</h1>
                 <span class="section-divider"></span>
-                <!--  <p class="section-description">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque</p> -->
+                <p class="section-description">Dokumentasi armada dan momen perjalanan pelanggan bersama {{ site.company }}</p>
             </div>
-            <div class="row no-gutters">
+            <div class="gallery-grid">
+                {% for item in site.data-gallery %}
+                <div class="gallery-card">
+                    <amp-img lightbox alt="{{ item.amp-img-alt | escape }}" src="{{ item.amp-img-scr }}" layout="fill"></amp-img>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </section>
+
+    <section id="instagram-feed" class="section-pad section-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Instagram {{ site.company }}</h2>
+                <span class="section-divider"></span>
+                <p class="section-description">Update aktivitas perjalanan dan armada terbaru kami di Instagram</p>
+            </div>
+            <div class="ig-grid">
                 {% for item in site.data-instagram %}
-                <div class="col-lg-4 col-md-6">
-                    <div class="gallery-item wow fadeInUp">
-                        <a href="#" class="gallery-popup">
-                                <amp-instagram data-shortcode="{{ item.data-shortcode }}"
-                                  width="1"
-                                  height="1"
-                                  layout="responsive">
-                                </amp-instagram>
-                                <!-- <amp-img class="gallery-popup" alt="{{ item.amp-img-alt }}" src="{{ item.amp-img-scr }}" width="{{ item.amp-img-width }}" height="{{ item.amp-img-height }}" layout="{{ item.amp-img-layout }}"></amp-img> -->
-                            </a>
-                    </div>
+                <div class="ig-card">
+                    <amp-instagram data-shortcode="{{ item.data-shortcode }}" width="1" height="1" layout="responsive"></amp-instagram>
                 </div>
                 {% endfor %}
             </div>
