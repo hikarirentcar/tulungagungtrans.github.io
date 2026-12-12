@@ -167,18 +167,16 @@ photos: /img/logo.jpg
                 <span class="section-divider"></span>
             </div>
             <div class="faq-list">
-                <amp-accordion>
-                    {% for item in site.data-faq %}
-                    <section>
-                        <h3 class="accordion-header">
-                            <span class="accordion-title">{{ item.question }}</span>
-                        </h3>
-                        <div class="accordion-content">
-                            <p>{{ item.answer }}</p>
-                        </div>
-                    </section>
-                    {% endfor %}
-                </amp-accordion>
+                {% for item in site.data-faq %}
+                <details class="faq-item">
+                    <summary class="accordion-header">
+                        <span class="accordion-title">{{ item.question }}</span>
+                    </summary>
+                    <div class="accordion-content">
+                        <p>{{ item.answer }}</p>
+                    </div>
+                </details>
+                {% endfor %}
             </div>
         </div>
     </section>

@@ -713,7 +713,7 @@ amp-sidebar .menu-item:hover {
     list-style: none;
 }
 
-amp-accordion section {
+.faq-item {
     background: var(--card-bg);
     border: 1px solid var(--border);
     border-radius: 12px;
@@ -723,11 +723,17 @@ amp-accordion section {
 }
 
 .accordion-header {
+    display: block;
+    list-style: none;
     background: transparent;
     border: 0;
     padding: 1.1rem 3rem 1.1rem 1.25rem;
     position: relative;
     cursor: pointer;
+}
+
+.accordion-header::-webkit-details-marker {
+    display: none;
 }
 
 .accordion-title {
@@ -750,7 +756,7 @@ amp-accordion section {
     color: var(--brand);
 }
 
-amp-accordion section[expanded] .accordion-header::after {
+.faq-item[open] .accordion-header::after {
     content: "−";
 }
 
