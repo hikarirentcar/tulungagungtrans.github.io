@@ -30,9 +30,7 @@
 <meta name="twitter:title" content="{{ page_title_text }} | {{ site.company }}">
 <meta name="twitter:description" content="{{ meta_desc | strip_html | escape }}">
 <meta name="twitter:image" content="{{ og_img }}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 {% if page.collection == 'posts' %}
 <script type='application/ld+json'>{"@context":"https://schema.org","@type":"BlogPosting","headline":"{{ page_title_text | escape }}","description":"{{ meta_desc | strip_html | escape }}","image":"{{ og_img }}","datePublished":"{{ page.date | date_to_xmlschema }}","author":{"@type":"Organization","name":"{{ site.company | escape }}"},"publisher":{"@type":"Organization","name":"{{ site.company | escape }}"},"mainEntityOfPage":{"@type":"WebPage","@id":"{{ site.siteurl }}{{ page.url }}"}}</script>
 {% elsif page.collection == 'data-products' %}
